@@ -1,0 +1,2 @@
+WASD- Movement
+Space- Fire
